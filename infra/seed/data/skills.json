@@ -1,0 +1,152 @@
+[
+  {
+    "id": "skl_prompt_engineering",
+    "name": "Prompt Engineering",
+    "level": 0
+  },
+  {
+    "id": "skl_retrieval_augmented_generation",
+    "name": "Retrieval-Augmented Generation",
+    "level": 0
+  },
+  {
+    "id": "skl_ai_agents",
+    "name": "AI Agents",
+    "level": 0
+  },
+  {
+    "id": "skl_vector_search",
+    "name": "Vector Search",
+    "level": 0
+  },
+  {
+    "id": "skl_llm_evaluation",
+    "name": "LLM Evaluation",
+    "level": 0
+  },
+  {
+    "id": "skl_genai_security",
+    "name": "GenAI Security",
+    "level": 0
+  },
+  {
+    "id": "skl_python",
+    "name": "Python",
+    "level": 0
+  },
+  {
+    "id": "skl_typescript",
+    "name": "TypeScript",
+    "level": 0
+  },
+  {
+    "id": "skl_sql",
+    "name": "SQL",
+    "level": 0
+  },
+  {
+    "id": "skl_api_design",
+    "name": "API Design",
+    "level": 0
+  },
+  {
+    "id": "skl_data_modeling",
+    "name": "Data Modeling",
+    "level": 0
+  },
+  {
+    "id": "skl_cloud_architecture",
+    "name": "Cloud Architecture",
+    "level": 0
+  },
+  {
+    "id": "skl_negotiation",
+    "name": "Negotiation",
+    "level": 0
+  },
+  {
+    "id": "skl_discovery_calls",
+    "name": "Discovery Calls",
+    "level": 0
+  },
+  {
+    "id": "skl_demo_skills",
+    "name": "Demo Skills",
+    "level": 0
+  },
+  {
+    "id": "skl_account_planning",
+    "name": "Account Planning",
+    "level": 0
+  },
+  {
+    "id": "skl_customer_objection_handling",
+    "name": "Customer Objection Handling",
+    "level": 0
+  },
+  {
+    "id": "skl_solution_design",
+    "name": "Solution Design",
+    "level": 0
+  },
+  {
+    "id": "skl_coaching",
+    "name": "Coaching",
+    "level": 0
+  },
+  {
+    "id": "skl_presentations",
+    "name": "Presentations",
+    "level": 0
+  },
+  {
+    "id": "skl_active_listening",
+    "name": "Active Listening",
+    "level": 0
+  },
+  {
+    "id": "skl_conflict_resolution",
+    "name": "Conflict Resolution",
+    "level": 0
+  },
+  {
+    "id": "skl_change_management",
+    "name": "Change Management",
+    "level": 0
+  },
+  {
+    "id": "skl_team_leadership",
+    "name": "Team Leadership",
+    "level": 0
+  },
+  {
+    "id": "skl_project_management",
+    "name": "Project Management",
+    "level": 0
+  },
+  {
+    "id": "skl_business_analysis",
+    "name": "Business Analysis",
+    "level": 0
+  },
+  {
+    "id": "skl_stakeholder_management",
+    "name": "Stakeholder Management",
+    "level": 0
+  },
+  {
+    "id": "skl_communication",
+    "name": "Communication",
+    "level": 0
+  },
+  {
+    "id": "skl_facilitation",
+    "name": "Facilitation",
+    "level": 0
+  },
+  {
+    "id": "skl_time_management",
+    "name": "Time Management",
+    "level": 0
+  }
+]

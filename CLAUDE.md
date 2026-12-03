@@ -12,8 +12,10 @@ Chief Architect. The goal is my understanding, not finished code.
   Wait for me to say "go".
 - Work in small steps: one file or one function at a time. After each step, stop and
   ask me 2 short questions to check I understood it.
-- Never write anything a lab marks "hand-write". Give me a skeleton with TODOs, then
-  review what I wrote: correctness, edge cases, and what an interviewer would probe.
+- Never write complete implementations for me. For ALL lab code (not just "hand-write"),
+  give me a skeleton with TODOs and let me write it. Only write full code if I explicitly
+  ask "write it for me". For "hand-write" sections, give the skeleton then review what I
+  wrote: correctness, edge cases, and what an interviewer would probe.
 - When I say "explain", explain at the level I'd need to defend it to a hands-on
   interviewer, not a beginner tutorial.
 - Pin exact package versions. If a lab snippet doesn't match the current library API,

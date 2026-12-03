@@ -1,0 +1,3130 @@
+[
+  {
+    "id": "crs_0001",
+    "title": "Handmade Gold Ball",
+    "skills": [
+      "skl_typescript",
+      "skl_retrieval_augmented_generation"
+    ],
+    "durationMin": 15,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0002",
+    "title": "Licensed Cotton Fish",
+    "skills": [
+      "skl_solution_design",
+      "skl_time_management",
+      "skl_demo_skills",
+      "skl_sql"
+    ],
+    "durationMin": 45,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0003",
+    "title": "Gorgeous Bamboo Pants",
+    "skills": [
+      "skl_demo_skills"
+    ],
+    "durationMin": 240,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0004",
+    "title": "Electronic Granite Car",
+    "skills": [
+      "skl_conflict_resolution",
+      "skl_team_leadership",
+      "skl_facilitation",
+      "skl_solution_design"
+    ],
+    "durationMin": 180,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0005",
+    "title": "Fresh Steel Mouse",
+    "skills": [
+      "skl_facilitation"
+    ],
+    "durationMin": 45,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0006",
+    "title": "Generic Concrete Chips",
+    "skills": [
+      "skl_python",
+      "skl_llm_evaluation"
+    ],
+    "durationMin": 180,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0007",
+    "title": "Tasty Steel Sausages",
+    "skills": [
+      "skl_data_modeling",
+      "skl_time_management",
+      "skl_vector_search"
+    ],
+    "durationMin": 240,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0008",
+    "title": "Fresh Silk Chair",
+    "skills": [
+      "skl_change_management",
+      "skl_llm_evaluation",
+      "skl_time_management"
+    ],
+    "durationMin": 240,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0009",
+    "title": "Fresh Granite Pizza",
+    "skills": [
+      "skl_ai_agents"
+    ],
+    "durationMin": 60,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0010",
+    "title": "Refined Steel Bike",
+    "skills": [
+      "skl_project_management"
+    ],
+    "durationMin": 15,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0011",
+    "title": "Bespoke Metal Hat",
+    "skills": [
+      "skl_conflict_resolution"
+    ],
+    "durationMin": 60,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0012",
+    "title": "Incredible Ceramic Salad",
+    "skills": [
+      "skl_typescript",
+      "skl_presentations",
+      "skl_active_listening"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0013",
+    "title": "Tasty Bamboo Salad",
+    "skills": [
+      "skl_coaching"
+    ],
+    "durationMin": 240,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0014",
+    "title": "Ergonomic Ceramic Hat",
+    "skills": [
+      "skl_stakeholder_management"
+    ],
+    "durationMin": 180,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0015",
+    "title": "Intelligent Rubber Car",
+    "skills": [
+      "skl_change_management",
+      "skl_account_planning"
+    ],
+    "durationMin": 90,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0016",
+    "title": "Elegant Wooden Chair",
+    "skills": [
+      "skl_solution_design",
+      "skl_facilitation",
+      "skl_typescript"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0017",
+    "title": "Awesome Concrete Chair",
+    "skills": [
+      "skl_customer_objection_handling",
+      "skl_coaching"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0018",
+    "title": "Bespoke Granite Tuna",
+    "skills": [
+      "skl_vector_search",
+      "skl_cloud_architecture"
+    ],
+    "durationMin": 15,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0019",
+    "title": "Unbranded Aluminum Keyboard",
+    "skills": [
+      "skl_communication",
+      "skl_conflict_resolution"
+    ],
+    "durationMin": 120,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0020",
+    "title": "Practical Rubber Bacon",
+    "skills": [
+      "skl_sql",
+      "skl_vector_search",
+      "skl_stakeholder_management",
+      "skl_solution_design"
+    ],
+    "durationMin": 60,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0021",
+    "title": "Tasty Ceramic Table",
+    "skills": [
+      "skl_presentations"
+    ],
+    "durationMin": 240,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0022",
+    "title": "Unbranded Cotton Fish",
+    "skills": [
+      "skl_discovery_calls",
+      "skl_active_listening"
+    ],
+    "durationMin": 120,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0023",
+    "title": "Generic Granite Chicken",
+    "skills": [
+      "skl_discovery_calls",
+      "skl_business_analysis",
+      "skl_team_leadership"
+    ],
+    "durationMin": 15,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0024",
+    "title": "Incredible Ceramic Pizza",
+    "skills": [
+      "skl_sql",
+      "skl_demo_skills",
+      "skl_prompt_engineering",
+      "skl_active_listening"
+    ],
+    "durationMin": 30,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0025",
+    "title": "Frozen Concrete Ball",
+    "skills": [
+      "skl_typescript"
+    ],
+    "durationMin": 30,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0026",
+    "title": "Licensed Marble Shirt",
+    "skills": [
+      "skl_stakeholder_management",
+      "skl_communication"
+    ],
+    "durationMin": 180,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0027",
+    "title": "Modern Gold Soap",
+    "skills": [
+      "skl_active_listening",
+      "skl_genai_security",
+      "skl_change_management",
+      "skl_python"
+    ],
+    "durationMin": 180,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0028",
+    "title": "Recycled Steel Car",
+    "skills": [
+      "skl_active_listening",
+      "skl_team_leadership",
+      "skl_api_design",
+      "skl_account_planning"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0029",
+    "title": "Gorgeous Bamboo Ball",
+    "skills": [
+      "skl_facilitation"
+    ],
+    "durationMin": 240,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0030",
+    "title": "Refined Wooden Soap",
+    "skills": [
+      "skl_genai_security"
+    ],
+    "durationMin": 120,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0031",
+    "title": "Handcrafted Marble Chicken",
+    "skills": [
+      "skl_ai_agents",
+      "skl_presentations",
+      "skl_conflict_resolution",
+      "skl_data_modeling"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0032",
+    "title": "Soft Cotton Shirt",
+    "skills": [
+      "skl_typescript"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0033",
+    "title": "Incredible Concrete Chips",
+    "skills": [
+      "skl_time_management",
+      "skl_data_modeling",
+      "skl_active_listening",
+      "skl_llm_evaluation"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0034",
+    "title": "Elegant Wooden Hat",
+    "skills": [
+      "skl_solution_design",
+      "skl_negotiation",
+      "skl_change_management",
+      "skl_communication"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0035",
+    "title": "Fresh Bamboo Keyboard",
+    "skills": [
+      "skl_presentations",
+      "skl_conflict_resolution"
+    ],
+    "durationMin": 180,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0036",
+    "title": "Intelligent Silk Shirt",
+    "skills": [
+      "skl_change_management",
+      "skl_cloud_architecture"
+    ],
+    "durationMin": 180,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0037",
+    "title": "Gorgeous Bronze Bacon",
+    "skills": [
+      "skl_genai_security"
+    ],
+    "durationMin": 60,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0038",
+    "title": "Small Cotton Soap",
+    "skills": [
+      "skl_solution_design",
+      "skl_project_management"
+    ],
+    "durationMin": 180,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0039",
+    "title": "Intelligent Aluminum Shoes",
+    "skills": [
+      "skl_cloud_architecture",
+      "skl_python"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0040",
+    "title": "Electronic Silk Computer",
+    "skills": [
+      "skl_discovery_calls",
+      "skl_python",
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 120,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0041",
+    "title": "Awesome Concrete Gloves",
+    "skills": [
+      "skl_team_leadership",
+      "skl_account_planning",
+      "skl_active_listening",
+      "skl_api_design"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0042",
+    "title": "Practical Ceramic Bike",
+    "skills": [
+      "skl_time_management",
+      "skl_change_management",
+      "skl_genai_security"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0043",
+    "title": "Fresh Silk Fish",
+    "skills": [
+      "skl_account_planning",
+      "skl_time_management"
+    ],
+    "durationMin": 180,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0044",
+    "title": "Electronic Gold Pizza",
+    "skills": [
+      "skl_solution_design",
+      "skl_account_planning",
+      "skl_active_listening"
+    ],
+    "durationMin": 30,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0045",
+    "title": "Oriental Plastic Bacon",
+    "skills": [
+      "skl_solution_design",
+      "skl_cloud_architecture"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0046",
+    "title": "Practical Plastic Car",
+    "skills": [
+      "skl_cloud_architecture",
+      "skl_llm_evaluation",
+      "skl_facilitation",
+      "skl_business_analysis"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0047",
+    "title": "Oriental Gold Gloves",
+    "skills": [
+      "skl_active_listening",
+      "skl_facilitation",
+      "skl_sql",
+      "skl_negotiation"
+    ],
+    "durationMin": 180,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0048",
+    "title": "Practical Marble Shirt",
+    "skills": [
+      "skl_active_listening"
+    ],
+    "durationMin": 90,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0049",
+    "title": "Small Rubber Ball",
+    "skills": [
+      "skl_api_design"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0050",
+    "title": "Luxurious Bronze Ball",
+    "skills": [
+      "skl_vector_search",
+      "skl_conflict_resolution",
+      "skl_customer_objection_handling",
+      "skl_change_management"
+    ],
+    "durationMin": 60,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0051",
+    "title": "Fantastic Metal Soap",
+    "skills": [
+      "skl_api_design",
+      "skl_team_leadership",
+      "skl_negotiation"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0052",
+    "title": "Recycled Bamboo Bacon",
+    "skills": [
+      "skl_facilitation",
+      "skl_coaching",
+      "skl_solution_design",
+      "skl_demo_skills"
+    ],
+    "durationMin": 30,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0053",
+    "title": "Refined Wooden Chips",
+    "skills": [
+      "skl_project_management",
+      "skl_coaching",
+      "skl_llm_evaluation"
+    ],
+    "durationMin": 30,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0054",
+    "title": "Electronic Wooden Bike",
+    "skills": [
+      "skl_data_modeling",
+      "skl_coaching",
+      "skl_stakeholder_management",
+      "skl_discovery_calls"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0055",
+    "title": "Rustic Aluminum Table",
+    "skills": [
+      "skl_data_modeling"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0056",
+    "title": "Rustic Plastic Mouse",
+    "skills": [
+      "skl_negotiation",
+      "skl_account_planning",
+      "skl_solution_design"
+    ],
+    "durationMin": 45,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0057",
+    "title": "Tasty Cotton Keyboard",
+    "skills": [
+      "skl_prompt_engineering",
+      "skl_cloud_architecture",
+      "skl_active_listening"
+    ],
+    "durationMin": 240,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0058",
+    "title": "Sleek Wooden Computer",
+    "skills": [
+      "skl_genai_security",
+      "skl_data_modeling"
+    ],
+    "durationMin": 45,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0059",
+    "title": "Ergonomic Granite Fish",
+    "skills": [
+      "skl_project_management"
+    ],
+    "durationMin": 30,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0060",
+    "title": "Frozen Steel Hat",
+    "skills": [
+      "skl_communication",
+      "skl_presentations"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0061",
+    "title": "Elegant Silk Chair",
+    "skills": [
+      "skl_account_planning",
+      "skl_team_leadership",
+      "skl_business_analysis",
+      "skl_presentations"
+    ],
+    "durationMin": 240,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0062",
+    "title": "Soft Wooden Hat",
+    "skills": [
+      "skl_time_management",
+      "skl_stakeholder_management",
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 240,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0063",
+    "title": "Incredible Metal Chicken",
+    "skills": [
+      "skl_genai_security",
+      "skl_sql",
+      "skl_demo_skills"
+    ],
+    "durationMin": 45,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0064",
+    "title": "Incredible Granite Tuna",
+    "skills": [
+      "skl_presentations",
+      "skl_business_analysis",
+      "skl_stakeholder_management",
+      "skl_conflict_resolution"
+    ],
+    "durationMin": 180,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0065",
+    "title": "Electronic Marble Hat",
+    "skills": [
+      "skl_business_analysis",
+      "skl_discovery_calls"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0066",
+    "title": "Ergonomic Granite Pizza",
+    "skills": [
+      "skl_negotiation",
+      "skl_facilitation",
+      "skl_conflict_resolution",
+      "skl_project_management"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0067",
+    "title": "Practical Metal Car",
+    "skills": [
+      "skl_team_leadership"
+    ],
+    "durationMin": 120,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0068",
+    "title": "Frozen Marble Hat",
+    "skills": [
+      "skl_solution_design",
+      "skl_facilitation",
+      "skl_time_management",
+      "skl_genai_security"
+    ],
+    "durationMin": 90,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0069",
+    "title": "Fantastic Gold Bike",
+    "skills": [
+      "skl_llm_evaluation",
+      "skl_stakeholder_management",
+      "skl_sql"
+    ],
+    "durationMin": 90,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0070",
+    "title": "Practical Ceramic Tuna",
+    "skills": [
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 90,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0071",
+    "title": "Bespoke Concrete Chips",
+    "skills": [
+      "skl_time_management"
+    ],
+    "durationMin": 120,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0072",
+    "title": "Luxurious Bronze Shoes",
+    "skills": [
+      "skl_llm_evaluation",
+      "skl_presentations"
+    ],
+    "durationMin": 15,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0073",
+    "title": "Rustic Marble Computer",
+    "skills": [
+      "skl_conflict_resolution",
+      "skl_ai_agents",
+      "skl_solution_design",
+      "skl_active_listening"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0074",
+    "title": "Refined Metal Pizza",
+    "skills": [
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 45,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0075",
+    "title": "Fresh Ceramic Mouse",
+    "skills": [
+      "skl_change_management",
+      "skl_llm_evaluation"
+    ],
+    "durationMin": 120,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0076",
+    "title": "Small Gold Keyboard",
+    "skills": [
+      "skl_negotiation",
+      "skl_typescript"
+    ],
+    "durationMin": 30,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0077",
+    "title": "Luxurious Bamboo Computer",
+    "skills": [
+      "skl_vector_search",
+      "skl_demo_skills",
+      "skl_negotiation"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0078",
+    "title": "Tasty Concrete Shirt",
+    "skills": [
+      "skl_presentations",
+      "skl_ai_agents",
+      "skl_time_management"
+    ],
+    "durationMin": 120,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0079",
+    "title": "Fresh Concrete Table",
+    "skills": [
+      "skl_vector_search",
+      "skl_python",
+      "skl_demo_skills"
+    ],
+    "durationMin": 60,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0080",
+    "title": "Refined Rubber Towels",
+    "skills": [
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 240,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0081",
+    "title": "Refined Steel Chips",
+    "skills": [
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 30,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0082",
+    "title": "Refined Plastic Mouse",
+    "skills": [
+      "skl_team_leadership"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0083",
+    "title": "Intelligent Marble Chicken",
+    "skills": [
+      "skl_time_management",
+      "skl_presentations",
+      "skl_negotiation",
+      "skl_llm_evaluation"
+    ],
+    "durationMin": 60,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0084",
+    "title": "Generic Silk Chair",
+    "skills": [
+      "skl_team_leadership",
+      "skl_conflict_resolution",
+      "skl_retrieval_augmented_generation"
+    ],
+    "durationMin": 45,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0085",
+    "title": "Refined Plastic Shoes",
+    "skills": [
+      "skl_customer_objection_handling",
+      "skl_stakeholder_management",
+      "skl_data_modeling",
+      "skl_time_management"
+    ],
+    "durationMin": 180,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0086",
+    "title": "Fresh Bamboo Fish",
+    "skills": [
+      "skl_presentations"
+    ],
+    "durationMin": 120,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0087",
+    "title": "Awesome Bronze Pants",
+    "skills": [
+      "skl_discovery_calls"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0088",
+    "title": "Licensed Concrete Towels",
+    "skills": [
+      "skl_conflict_resolution",
+      "skl_demo_skills",
+      "skl_customer_objection_handling",
+      "skl_project_management"
+    ],
+    "durationMin": 15,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0089",
+    "title": "Handmade Steel Pants",
+    "skills": [
+      "skl_facilitation",
+      "skl_business_analysis"
+    ],
+    "durationMin": 15,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0090",
+    "title": "Frozen Cotton Soap",
+    "skills": [
+      "skl_cloud_architecture",
+      "skl_presentations",
+      "skl_conflict_resolution",
+      "skl_sql"
+    ],
+    "durationMin": 240,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0091",
+    "title": "Tasty Rubber Cheese",
+    "skills": [
+      "skl_change_management",
+      "skl_discovery_calls"
+    ],
+    "durationMin": 60,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0092",
+    "title": "Oriental Bamboo Towels",
+    "skills": [
+      "skl_conflict_resolution",
+      "skl_cloud_architecture",
+      "skl_coaching"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0093",
+    "title": "Modern Bronze Sausages",
+    "skills": [
+      "skl_conflict_resolution"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0094",
+    "title": "Refined Granite Salad",
+    "skills": [
+      "skl_ai_agents",
+      "skl_discovery_calls",
+      "skl_customer_objection_handling",
+      "skl_presentations"
+    ],
+    "durationMin": 30,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0095",
+    "title": "Handmade Metal Table",
+    "skills": [
+      "skl_customer_objection_handling",
+      "skl_business_analysis"
+    ],
+    "durationMin": 240,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0096",
+    "title": "Unbranded Marble Pants",
+    "skills": [
+      "skl_stakeholder_management",
+      "skl_business_analysis"
+    ],
+    "durationMin": 120,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0097",
+    "title": "Licensed Rubber Chair",
+    "skills": [
+      "skl_presentations",
+      "skl_typescript",
+      "skl_change_management",
+      "skl_data_modeling"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0098",
+    "title": "Fantastic Rubber Pants",
+    "skills": [
+      "skl_change_management"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0099",
+    "title": "Oriental Wooden Bike",
+    "skills": [
+      "skl_cloud_architecture"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0100",
+    "title": "Fantastic Plastic Tuna",
+    "skills": [
+      "skl_presentations",
+      "skl_python",
+      "skl_change_management",
+      "skl_vector_search"
+    ],
+    "durationMin": 120,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0101",
+    "title": "Modern Wooden Hat",
+    "skills": [
+      "skl_vector_search",
+      "skl_negotiation",
+      "skl_api_design",
+      "skl_business_analysis"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0102",
+    "title": "Awesome Bronze Pants",
+    "skills": [
+      "skl_communication",
+      "skl_prompt_engineering",
+      "skl_stakeholder_management"
+    ],
+    "durationMin": 60,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0103",
+    "title": "Handcrafted Plastic Table",
+    "skills": [
+      "skl_vector_search"
+    ],
+    "durationMin": 15,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0104",
+    "title": "Licensed Plastic Fish",
+    "skills": [
+      "skl_ai_agents"
+    ],
+    "durationMin": 15,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0105",
+    "title": "Incredible Granite Tuna",
+    "skills": [
+      "skl_typescript",
+      "skl_sql",
+      "skl_business_analysis",
+      "skl_vector_search"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0106",
+    "title": "Recycled Plastic Shoes",
+    "skills": [
+      "skl_facilitation",
+      "skl_team_leadership",
+      "skl_negotiation",
+      "skl_vector_search"
+    ],
+    "durationMin": 180,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0107",
+    "title": "Oriental Bamboo Soap",
+    "skills": [
+      "skl_ai_agents"
+    ],
+    "durationMin": 240,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0108",
+    "title": "Tasty Granite Fish",
+    "skills": [
+      "skl_project_management",
+      "skl_cloud_architecture",
+      "skl_active_listening"
+    ],
+    "durationMin": 240,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0109",
+    "title": "Awesome Steel Salad",
+    "skills": [
+      "skl_vector_search"
+    ],
+    "durationMin": 180,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0110",
+    "title": "Oriental Aluminum Chips",
+    "skills": [
+      "skl_change_management",
+      "skl_solution_design",
+      "skl_python",
+      "skl_cloud_architecture"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0111",
+    "title": "Intelligent Cotton Pants",
+    "skills": [
+      "skl_cloud_architecture",
+      "skl_time_management",
+      "skl_change_management"
+    ],
+    "durationMin": 60,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0112",
+    "title": "Awesome Ceramic Pants",
+    "skills": [
+      "skl_retrieval_augmented_generation",
+      "skl_cloud_architecture",
+      "skl_vector_search",
+      "skl_data_modeling"
+    ],
+    "durationMin": 30,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0113",
+    "title": "Soft Cotton Chicken",
+    "skills": [
+      "skl_llm_evaluation",
+      "skl_time_management",
+      "skl_sql",
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 240,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0114",
+    "title": "Ergonomic Concrete Pizza",
+    "skills": [
+      "skl_conflict_resolution"
+    ],
+    "durationMin": 240,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0115",
+    "title": "Handmade Rubber Salad",
+    "skills": [
+      "skl_time_management",
+      "skl_presentations"
+    ],
+    "durationMin": 15,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0116",
+    "title": "Frozen Plastic Hat",
+    "skills": [
+      "skl_customer_objection_handling",
+      "skl_project_management"
+    ],
+    "durationMin": 45,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0117",
+    "title": "Handmade Metal Towels",
+    "skills": [
+      "skl_negotiation",
+      "skl_sql",
+      "skl_discovery_calls",
+      "skl_vector_search"
+    ],
+    "durationMin": 90,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0118",
+    "title": "Soft Plastic Bacon",
+    "skills": [
+      "skl_llm_evaluation",
+      "skl_team_leadership",
+      "skl_conflict_resolution",
+      "skl_coaching"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0119",
+    "title": "Handmade Metal Computer",
+    "skills": [
+      "skl_genai_security"
+    ],
+    "durationMin": 30,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0120",
+    "title": "Elegant Plastic Bacon",
+    "skills": [
+      "skl_business_analysis",
+      "skl_time_management",
+      "skl_solution_design",
+      "skl_demo_skills"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0121",
+    "title": "Small Granite Bike",
+    "skills": [
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 180,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0122",
+    "title": "Licensed Concrete Soap",
+    "skills": [
+      "skl_prompt_engineering",
+      "skl_data_modeling"
+    ],
+    "durationMin": 180,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0123",
+    "title": "Refined Cotton Gloves",
+    "skills": [
+      "skl_team_leadership"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0124",
+    "title": "Fresh Cotton Keyboard",
+    "skills": [
+      "skl_project_management",
+      "skl_ai_agents",
+      "skl_presentations",
+      "skl_discovery_calls"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0125",
+    "title": "Small Concrete Bacon",
+    "skills": [
+      "skl_change_management"
+    ],
+    "durationMin": 30,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0126",
+    "title": "Ergonomic Bronze Hat",
+    "skills": [
+      "skl_facilitation",
+      "skl_account_planning"
+    ],
+    "durationMin": 15,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0127",
+    "title": "Elegant Aluminum Ball",
+    "skills": [
+      "skl_stakeholder_management",
+      "skl_sql"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0128",
+    "title": "Sleek Wooden Chips",
+    "skills": [
+      "skl_presentations"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0129",
+    "title": "Ergonomic Plastic Bacon",
+    "skills": [
+      "skl_communication"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0130",
+    "title": "Incredible Plastic Computer",
+    "skills": [
+      "skl_project_management",
+      "skl_business_analysis",
+      "skl_prompt_engineering",
+      "skl_change_management"
+    ],
+    "durationMin": 30,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0131",
+    "title": "Bespoke Plastic Chair",
+    "skills": [
+      "skl_typescript",
+      "skl_presentations"
+    ],
+    "durationMin": 60,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0132",
+    "title": "Modern Silk Chips",
+    "skills": [
+      "skl_vector_search",
+      "skl_solution_design",
+      "skl_team_leadership"
+    ],
+    "durationMin": 240,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0133",
+    "title": "Fresh Bronze Cheese",
+    "skills": [
+      "skl_genai_security"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0134",
+    "title": "Bespoke Granite Tuna",
+    "skills": [
+      "skl_change_management"
+    ],
+    "durationMin": 90,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0135",
+    "title": "Refined Gold Keyboard",
+    "skills": [
+      "skl_discovery_calls",
+      "skl_demo_skills",
+      "skl_retrieval_augmented_generation"
+    ],
+    "durationMin": 60,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0136",
+    "title": "Practical Metal Car",
+    "skills": [
+      "skl_genai_security",
+      "skl_solution_design",
+      "skl_business_analysis"
+    ],
+    "durationMin": 15,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0137",
+    "title": "Elegant Cotton Bike",
+    "skills": [
+      "skl_sql",
+      "skl_account_planning"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0138",
+    "title": "Tasty Plastic Chips",
+    "skills": [
+      "skl_cloud_architecture"
+    ],
+    "durationMin": 180,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0139",
+    "title": "Licensed Concrete Salad",
+    "skills": [
+      "skl_communication",
+      "skl_team_leadership"
+    ],
+    "durationMin": 60,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0140",
+    "title": "Handmade Silk Chair",
+    "skills": [
+      "skl_data_modeling",
+      "skl_api_design",
+      "skl_team_leadership",
+      "skl_retrieval_augmented_generation"
+    ],
+    "durationMin": 45,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0141",
+    "title": "Electronic Silk Pants",
+    "skills": [
+      "skl_vector_search"
+    ],
+    "durationMin": 45,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0142",
+    "title": "Fresh Metal Salad",
+    "skills": [
+      "skl_account_planning"
+    ],
+    "durationMin": 60,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0143",
+    "title": "Handmade Rubber Mouse",
+    "skills": [
+      "skl_data_modeling",
+      "skl_business_analysis",
+      "skl_vector_search"
+    ],
+    "durationMin": 180,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0144",
+    "title": "Soft Plastic Hat",
+    "skills": [
+      "skl_ai_agents"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0145",
+    "title": "Refined Concrete Chair",
+    "skills": [
+      "skl_team_leadership",
+      "skl_python"
+    ],
+    "durationMin": 180,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0146",
+    "title": "Bespoke Metal Towels",
+    "skills": [
+      "skl_time_management",
+      "skl_presentations"
+    ],
+    "durationMin": 60,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0147",
+    "title": "Recycled Steel Pants",
+    "skills": [
+      "skl_api_design",
+      "skl_customer_objection_handling",
+      "skl_presentations",
+      "skl_active_listening"
+    ],
+    "durationMin": 30,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0148",
+    "title": "Practical Bronze Chair",
+    "skills": [
+      "skl_genai_security"
+    ],
+    "durationMin": 15,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0149",
+    "title": "Bespoke Bronze Pants",
+    "skills": [
+      "skl_data_modeling",
+      "skl_prompt_engineering",
+      "skl_active_listening"
+    ],
+    "durationMin": 45,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0150",
+    "title": "Electronic Bronze Computer",
+    "skills": [
+      "skl_api_design"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0151",
+    "title": "Recycled Rubber Car",
+    "skills": [
+      "skl_team_leadership",
+      "skl_active_listening",
+      "skl_discovery_calls",
+      "skl_python"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0152",
+    "title": "Frozen Bronze Mouse",
+    "skills": [
+      "skl_team_leadership"
+    ],
+    "durationMin": 240,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0153",
+    "title": "Unbranded Silk Chips",
+    "skills": [
+      "skl_account_planning",
+      "skl_conflict_resolution",
+      "skl_vector_search",
+      "skl_ai_agents"
+    ],
+    "durationMin": 15,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0154",
+    "title": "Oriental Bamboo Pizza",
+    "skills": [
+      "skl_python",
+      "skl_business_analysis"
+    ],
+    "durationMin": 30,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0155",
+    "title": "Unbranded Cotton Ball",
+    "skills": [
+      "skl_time_management",
+      "skl_communication"
+    ],
+    "durationMin": 15,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0156",
+    "title": "Elegant Wooden Keyboard",
+    "skills": [
+      "skl_typescript",
+      "skl_coaching"
+    ],
+    "durationMin": 240,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0157",
+    "title": "Awesome Ceramic Soap",
+    "skills": [
+      "skl_sql",
+      "skl_api_design"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0158",
+    "title": "Rustic Granite Pants",
+    "skills": [
+      "skl_account_planning"
+    ],
+    "durationMin": 120,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0159",
+    "title": "Electronic Plastic Pants",
+    "skills": [
+      "skl_llm_evaluation",
+      "skl_typescript"
+    ],
+    "durationMin": 30,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0160",
+    "title": "Oriental Cotton Mouse",
+    "skills": [
+      "skl_stakeholder_management",
+      "skl_change_management"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0161",
+    "title": "Frozen Ceramic Shoes",
+    "skills": [
+      "skl_project_management",
+      "skl_coaching",
+      "skl_conflict_resolution",
+      "skl_account_planning"
+    ],
+    "durationMin": 45,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0162",
+    "title": "Handcrafted Rubber Chicken",
+    "skills": [
+      "skl_negotiation",
+      "skl_retrieval_augmented_generation",
+      "skl_conflict_resolution"
+    ],
+    "durationMin": 240,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0163",
+    "title": "Rustic Marble Tuna",
+    "skills": [
+      "skl_project_management",
+      "skl_api_design",
+      "skl_business_analysis",
+      "skl_conflict_resolution"
+    ],
+    "durationMin": 15,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0164",
+    "title": "Awesome Silk Towels",
+    "skills": [
+      "skl_discovery_calls",
+      "skl_solution_design",
+      "skl_typescript"
+    ],
+    "durationMin": 15,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0165",
+    "title": "Generic Silk Sausages",
+    "skills": [
+      "skl_prompt_engineering",
+      "skl_negotiation",
+      "skl_presentations",
+      "skl_stakeholder_management"
+    ],
+    "durationMin": 180,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0166",
+    "title": "Licensed Bamboo Soap",
+    "skills": [
+      "skl_ai_agents"
+    ],
+    "durationMin": 15,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0167",
+    "title": "Refined Bronze Sausages",
+    "skills": [
+      "skl_account_planning"
+    ],
+    "durationMin": 15,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0168",
+    "title": "Awesome Bronze Chair",
+    "skills": [
+      "skl_discovery_calls"
+    ],
+    "durationMin": 45,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0169",
+    "title": "Sleek Gold Car",
+    "skills": [
+      "skl_genai_security",
+      "skl_negotiation",
+      "skl_change_management",
+      "skl_llm_evaluation"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0170",
+    "title": "Oriental Cotton Chips",
+    "skills": [
+      "skl_vector_search"
+    ],
+    "durationMin": 240,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0171",
+    "title": "Generic Granite Gloves",
+    "skills": [
+      "skl_coaching",
+      "skl_cloud_architecture",
+      "skl_negotiation",
+      "skl_solution_design"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0172",
+    "title": "Oriental Cotton Cheese",
+    "skills": [
+      "skl_retrieval_augmented_generation",
+      "skl_ai_agents"
+    ],
+    "durationMin": 15,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0173",
+    "title": "Fantastic Cotton Sausages",
+    "skills": [
+      "skl_facilitation",
+      "skl_cloud_architecture"
+    ],
+    "durationMin": 180,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0174",
+    "title": "Sleek Marble Car",
+    "skills": [
+      "skl_python",
+      "skl_active_listening"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0175",
+    "title": "Bespoke Aluminum Chicken",
+    "skills": [
+      "skl_communication"
+    ],
+    "durationMin": 30,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0176",
+    "title": "Generic Wooden Pants",
+    "skills": [
+      "skl_sql",
+      "skl_data_modeling"
+    ],
+    "durationMin": 180,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0177",
+    "title": "Handcrafted Wooden Fish",
+    "skills": [
+      "skl_stakeholder_management",
+      "skl_api_design",
+      "skl_active_listening"
+    ],
+    "durationMin": 45,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0178",
+    "title": "Luxurious Cotton Salad",
+    "skills": [
+      "skl_facilitation",
+      "skl_communication"
+    ],
+    "durationMin": 30,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0179",
+    "title": "Intelligent Silk Bike",
+    "skills": [
+      "skl_project_management"
+    ],
+    "durationMin": 120,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0180",
+    "title": "Practical Steel Tuna",
+    "skills": [
+      "skl_facilitation",
+      "skl_cloud_architecture",
+      "skl_typescript",
+      "skl_ai_agents"
+    ],
+    "durationMin": 60,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0181",
+    "title": "Electronic Granite Ball",
+    "skills": [
+      "skl_coaching"
+    ],
+    "durationMin": 240,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0182",
+    "title": "Intelligent Cotton Towels",
+    "skills": [
+      "skl_genai_security"
+    ],
+    "durationMin": 60,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0183",
+    "title": "Recycled Aluminum Soap",
+    "skills": [
+      "skl_negotiation"
+    ],
+    "durationMin": 15,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0184",
+    "title": "Generic Ceramic Chips",
+    "skills": [
+      "skl_demo_skills",
+      "skl_change_management",
+      "skl_customer_objection_handling",
+      "skl_project_management"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0185",
+    "title": "Unbranded Gold Chair",
+    "skills": [
+      "skl_sql",
+      "skl_negotiation",
+      "skl_typescript"
+    ],
+    "durationMin": 120,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0186",
+    "title": "Fresh Bronze Chair",
+    "skills": [
+      "skl_business_analysis",
+      "skl_genai_security",
+      "skl_vector_search",
+      "skl_team_leadership"
+    ],
+    "durationMin": 240,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0187",
+    "title": "Fantastic Bronze Soap",
+    "skills": [
+      "skl_cloud_architecture",
+      "skl_llm_evaluation"
+    ],
+    "durationMin": 180,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0188",
+    "title": "Fantastic Aluminum Chips",
+    "skills": [
+      "skl_sql",
+      "skl_time_management",
+      "skl_discovery_calls"
+    ],
+    "durationMin": 180,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0189",
+    "title": "Elegant Bronze Soap",
+    "skills": [
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0190",
+    "title": "Small Bronze Pants",
+    "skills": [
+      "skl_ai_agents"
+    ],
+    "durationMin": 45,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0191",
+    "title": "Ergonomic Gold Table",
+    "skills": [
+      "skl_vector_search",
+      "skl_llm_evaluation"
+    ],
+    "durationMin": 60,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0192",
+    "title": "Sleek Rubber Mouse",
+    "skills": [
+      "skl_sql",
+      "skl_time_management",
+      "skl_retrieval_augmented_generation"
+    ],
+    "durationMin": 240,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0193",
+    "title": "Modern Marble Soap",
+    "skills": [
+      "skl_solution_design"
+    ],
+    "durationMin": 45,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0194",
+    "title": "Frozen Aluminum Shirt",
+    "skills": [
+      "skl_team_leadership",
+      "skl_python",
+      "skl_coaching"
+    ],
+    "durationMin": 240,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0195",
+    "title": "Ergonomic Plastic Table",
+    "skills": [
+      "skl_team_leadership"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0196",
+    "title": "Luxurious Marble Sausages",
+    "skills": [
+      "skl_active_listening",
+      "skl_sql"
+    ],
+    "durationMin": 45,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0197",
+    "title": "Tasty Concrete Gloves",
+    "skills": [
+      "skl_cloud_architecture",
+      "skl_data_modeling",
+      "skl_change_management",
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 45,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0198",
+    "title": "Electronic Silk Car",
+    "skills": [
+      "skl_facilitation",
+      "skl_stakeholder_management"
+    ],
+    "durationMin": 180,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0199",
+    "title": "Sleek Steel Sausages",
+    "skills": [
+      "skl_solution_design",
+      "skl_typescript",
+      "skl_negotiation"
+    ],
+    "durationMin": 60,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0200",
+    "title": "Practical Aluminum Ball",
+    "skills": [
+      "skl_customer_objection_handling",
+      "skl_communication",
+      "skl_negotiation",
+      "skl_stakeholder_management"
+    ],
+    "durationMin": 180,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0201",
+    "title": "Handcrafted Ceramic Cheese",
+    "skills": [
+      "skl_change_management",
+      "skl_discovery_calls",
+      "skl_customer_objection_handling"
+    ],
+    "durationMin": 30,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0202",
+    "title": "Licensed Rubber Chicken",
+    "skills": [
+      "skl_account_planning",
+      "skl_facilitation",
+      "skl_solution_design"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0203",
+    "title": "Practical Cotton Tuna",
+    "skills": [
+      "skl_solution_design",
+      "skl_genai_security",
+      "skl_team_leadership"
+    ],
+    "durationMin": 15,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0204",
+    "title": "Elegant Steel Tuna",
+    "skills": [
+      "skl_communication"
+    ],
+    "durationMin": 240,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0205",
+    "title": "Handmade Rubber Sausages",
+    "skills": [
+      "skl_customer_objection_handling",
+      "skl_ai_agents",
+      "skl_genai_security"
+    ],
+    "durationMin": 60,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0206",
+    "title": "Frozen Cotton Shoes",
+    "skills": [
+      "skl_active_listening"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0207",
+    "title": "Rustic Bronze Tuna",
+    "skills": [
+      "skl_communication"
+    ],
+    "durationMin": 60,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0208",
+    "title": "Electronic Plastic Bike",
+    "skills": [
+      "skl_cloud_architecture",
+      "skl_vector_search",
+      "skl_ai_agents",
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0209",
+    "title": "Fresh Steel Keyboard",
+    "skills": [
+      "skl_vector_search",
+      "skl_typescript",
+      "skl_team_leadership",
+      "skl_python"
+    ],
+    "durationMin": 15,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0210",
+    "title": "Fantastic Ceramic Chicken",
+    "skills": [
+      "skl_active_listening",
+      "skl_api_design",
+      "skl_python",
+      "skl_coaching"
+    ],
+    "durationMin": 90,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0211",
+    "title": "Sleek Plastic Bike",
+    "skills": [
+      "skl_api_design",
+      "skl_facilitation",
+      "skl_sql",
+      "skl_cloud_architecture"
+    ],
+    "durationMin": 90,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0212",
+    "title": "Ergonomic Gold Gloves",
+    "skills": [
+      "skl_cloud_architecture",
+      "skl_vector_search",
+      "skl_python"
+    ],
+    "durationMin": 240,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0213",
+    "title": "Soft Granite Bike",
+    "skills": [
+      "skl_change_management",
+      "skl_cloud_architecture",
+      "skl_prompt_engineering",
+      "skl_communication"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0214",
+    "title": "Electronic Bronze Shirt",
+    "skills": [
+      "skl_account_planning",
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 240,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0215",
+    "title": "Soft Wooden Towels",
+    "skills": [
+      "skl_demo_skills",
+      "skl_customer_objection_handling",
+      "skl_vector_search"
+    ],
+    "durationMin": 180,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0216",
+    "title": "Electronic Cotton Mouse",
+    "skills": [
+      "skl_active_listening"
+    ],
+    "durationMin": 180,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0217",
+    "title": "Unbranded Wooden Shirt",
+    "skills": [
+      "skl_cloud_architecture",
+      "skl_python",
+      "skl_project_management",
+      "skl_team_leadership"
+    ],
+    "durationMin": 120,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0218",
+    "title": "Refined Concrete Chicken",
+    "skills": [
+      "skl_account_planning",
+      "skl_retrieval_augmented_generation",
+      "skl_solution_design",
+      "skl_discovery_calls"
+    ],
+    "durationMin": 180,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0219",
+    "title": "Practical Bamboo Pants",
+    "skills": [
+      "skl_change_management"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0220",
+    "title": "Modern Rubber Gloves",
+    "skills": [
+      "skl_typescript",
+      "skl_api_design",
+      "skl_stakeholder_management",
+      "skl_time_management"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0221",
+    "title": "Rustic Bronze Table",
+    "skills": [
+      "skl_active_listening",
+      "skl_team_leadership",
+      "skl_api_design"
+    ],
+    "durationMin": 15,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0222",
+    "title": "Awesome Rubber Mouse",
+    "skills": [
+      "skl_conflict_resolution",
+      "skl_facilitation",
+      "skl_communication"
+    ],
+    "durationMin": 120,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0223",
+    "title": "Small Gold Cheese",
+    "skills": [
+      "skl_account_planning",
+      "skl_api_design",
+      "skl_ai_agents",
+      "skl_communication"
+    ],
+    "durationMin": 30,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0224",
+    "title": "Small Bamboo Computer",
+    "skills": [
+      "skl_llm_evaluation"
+    ],
+    "durationMin": 60,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0225",
+    "title": "Electronic Metal Mouse",
+    "skills": [
+      "skl_time_management"
+    ],
+    "durationMin": 45,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0226",
+    "title": "Fantastic Ceramic Pizza",
+    "skills": [
+      "skl_api_design",
+      "skl_negotiation",
+      "skl_business_analysis",
+      "skl_conflict_resolution"
+    ],
+    "durationMin": 180,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0227",
+    "title": "Luxurious Concrete Fish",
+    "skills": [
+      "skl_communication",
+      "skl_active_listening",
+      "skl_vector_search"
+    ],
+    "durationMin": 60,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0228",
+    "title": "Incredible Wooden Chair",
+    "skills": [
+      "skl_presentations",
+      "skl_project_management",
+      "skl_typescript",
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 120,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0229",
+    "title": "Modern Plastic Chair",
+    "skills": [
+      "skl_customer_objection_handling"
+    ],
+    "durationMin": 30,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0230",
+    "title": "Unbranded Metal Cheese",
+    "skills": [
+      "skl_demo_skills",
+      "skl_stakeholder_management",
+      "skl_account_planning",
+      "skl_discovery_calls"
+    ],
+    "durationMin": 180,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0231",
+    "title": "Bespoke Rubber Gloves",
+    "skills": [
+      "skl_llm_evaluation",
+      "skl_communication"
+    ],
+    "durationMin": 30,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0232",
+    "title": "Small Aluminum Pizza",
+    "skills": [
+      "skl_change_management",
+      "skl_discovery_calls",
+      "skl_presentations",
+      "skl_customer_objection_handling"
+    ],
+    "durationMin": 90,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0233",
+    "title": "Oriental Ceramic Soap",
+    "skills": [
+      "skl_business_analysis",
+      "skl_data_modeling",
+      "skl_discovery_calls"
+    ],
+    "durationMin": 90,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0234",
+    "title": "Frozen Concrete Tuna",
+    "skills": [
+      "skl_presentations",
+      "skl_data_modeling"
+    ],
+    "durationMin": 90,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0235",
+    "title": "Small Cotton Shirt",
+    "skills": [
+      "skl_active_listening"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0236",
+    "title": "Rustic Gold Hat",
+    "skills": [
+      "skl_cloud_architecture"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0237",
+    "title": "Refined Rubber Bike",
+    "skills": [
+      "skl_change_management",
+      "skl_business_analysis",
+      "skl_coaching"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0238",
+    "title": "Refined Cotton Shoes",
+    "skills": [
+      "skl_python"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0239",
+    "title": "Rustic Ceramic Gloves",
+    "skills": [
+      "skl_presentations",
+      "skl_api_design",
+      "skl_vector_search"
+    ],
+    "durationMin": 90,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0240",
+    "title": "Fantastic Rubber Fish",
+    "skills": [
+      "skl_discovery_calls"
+    ],
+    "durationMin": 45,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0241",
+    "title": "Oriental Silk Pizza",
+    "skills": [
+      "skl_team_leadership",
+      "skl_coaching",
+      "skl_typescript"
+    ],
+    "durationMin": 30,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0242",
+    "title": "Small Bronze Shirt",
+    "skills": [
+      "skl_coaching",
+      "skl_time_management",
+      "skl_discovery_calls"
+    ],
+    "durationMin": 15,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0243",
+    "title": "Oriental Silk Towels",
+    "skills": [
+      "skl_facilitation",
+      "skl_llm_evaluation",
+      "skl_coaching"
+    ],
+    "durationMin": 180,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0244",
+    "title": "Oriental Steel Gloves",
+    "skills": [
+      "skl_time_management"
+    ],
+    "durationMin": 30,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0245",
+    "title": "Incredible Wooden Chair",
+    "skills": [
+      "skl_typescript",
+      "skl_team_leadership",
+      "skl_api_design",
+      "skl_solution_design"
+    ],
+    "durationMin": 15,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0246",
+    "title": "Soft Silk Cheese",
+    "skills": [
+      "skl_change_management",
+      "skl_customer_objection_handling"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0247",
+    "title": "Incredible Metal Chips",
+    "skills": [
+      "skl_time_management",
+      "skl_business_analysis",
+      "skl_conflict_resolution"
+    ],
+    "durationMin": 30,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0248",
+    "title": "Tasty Wooden Pants",
+    "skills": [
+      "skl_llm_evaluation",
+      "skl_typescript",
+      "skl_coaching"
+    ],
+    "durationMin": 45,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0249",
+    "title": "Modern Concrete Pants",
+    "skills": [
+      "skl_team_leadership",
+      "skl_project_management",
+      "skl_communication",
+      "skl_time_management"
+    ],
+    "durationMin": 90,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0250",
+    "title": "Recycled Aluminum Chips",
+    "skills": [
+      "skl_genai_security"
+    ],
+    "durationMin": 90,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0251",
+    "title": "Fantastic Marble Computer",
+    "skills": [
+      "skl_python",
+      "skl_genai_security",
+      "skl_sql"
+    ],
+    "durationMin": 45,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0252",
+    "title": "Tasty Steel Pants",
+    "skills": [
+      "skl_project_management",
+      "skl_solution_design"
+    ],
+    "durationMin": 180,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0253",
+    "title": "Handmade Marble Towels",
+    "skills": [
+      "skl_llm_evaluation",
+      "skl_business_analysis",
+      "skl_demo_skills",
+      "skl_solution_design"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0254",
+    "title": "Handcrafted Marble Towels",
+    "skills": [
+      "skl_sql",
+      "skl_conflict_resolution",
+      "skl_team_leadership"
+    ],
+    "durationMin": 60,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0255",
+    "title": "Oriental Bronze Cheese",
+    "skills": [
+      "skl_coaching",
+      "skl_ai_agents"
+    ],
+    "durationMin": 180,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0256",
+    "title": "Handcrafted Metal Bacon",
+    "skills": [
+      "skl_ai_agents"
+    ],
+    "durationMin": 15,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0257",
+    "title": "Generic Marble Cheese",
+    "skills": [
+      "skl_api_design"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0258",
+    "title": "Elegant Bamboo Soap",
+    "skills": [
+      "skl_genai_security",
+      "skl_python",
+      "skl_team_leadership",
+      "skl_facilitation"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0259",
+    "title": "Bespoke Granite Sausages",
+    "skills": [
+      "skl_coaching"
+    ],
+    "durationMin": 120,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0260",
+    "title": "Gorgeous Aluminum Mouse",
+    "skills": [
+      "skl_prompt_engineering"
+    ],
+    "durationMin": 180,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0261",
+    "title": "Licensed Cotton Mouse",
+    "skills": [
+      "skl_discovery_calls",
+      "skl_stakeholder_management",
+      "skl_conflict_resolution",
+      "skl_cloud_architecture"
+    ],
+    "durationMin": 120,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0262",
+    "title": "Sleek Silk Bacon",
+    "skills": [
+      "skl_active_listening",
+      "skl_stakeholder_management",
+      "skl_conflict_resolution",
+      "skl_team_leadership"
+    ],
+    "durationMin": 90,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0263",
+    "title": "Unbranded Bamboo Hat",
+    "skills": [
+      "skl_typescript",
+      "skl_python",
+      "skl_customer_objection_handling",
+      "skl_ai_agents"
+    ],
+    "durationMin": 30,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0264",
+    "title": "Incredible Aluminum Chair",
+    "skills": [
+      "skl_cloud_architecture",
+      "skl_typescript"
+    ],
+    "durationMin": 30,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0265",
+    "title": "Bespoke Granite Car",
+    "skills": [
+      "skl_team_leadership",
+      "skl_communication",
+      "skl_vector_search",
+      "skl_conflict_resolution"
+    ],
+    "durationMin": 180,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0266",
+    "title": "Generic Granite Hat",
+    "skills": [
+      "skl_solution_design"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0267",
+    "title": "Refined Metal Keyboard",
+    "skills": [
+      "skl_solution_design",
+      "skl_negotiation",
+      "skl_api_design"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0268",
+    "title": "Small Bronze Shirt",
+    "skills": [
+      "skl_genai_security",
+      "skl_team_leadership",
+      "skl_project_management",
+      "skl_discovery_calls"
+    ],
+    "durationMin": 240,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0269",
+    "title": "Rustic Aluminum Chicken",
+    "skills": [
+      "skl_ai_agents",
+      "skl_llm_evaluation"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0270",
+    "title": "Ergonomic Ceramic Table",
+    "skills": [
+      "skl_ai_agents",
+      "skl_customer_objection_handling",
+      "skl_conflict_resolution",
+      "skl_python"
+    ],
+    "durationMin": 60,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0271",
+    "title": "Incredible Steel Bacon",
+    "skills": [
+      "skl_api_design"
+    ],
+    "durationMin": 30,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0272",
+    "title": "Modern Plastic Fish",
+    "skills": [
+      "skl_api_design",
+      "skl_negotiation"
+    ],
+    "durationMin": 45,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0273",
+    "title": "Tasty Metal Chair",
+    "skills": [
+      "skl_discovery_calls",
+      "skl_time_management"
+    ],
+    "durationMin": 120,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0274",
+    "title": "Small Gold Salad",
+    "skills": [
+      "skl_llm_evaluation",
+      "skl_sql"
+    ],
+    "durationMin": 60,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0275",
+    "title": "Tasty Bamboo Ball",
+    "skills": [
+      "skl_business_analysis",
+      "skl_communication",
+      "skl_cloud_architecture",
+      "skl_coaching"
+    ],
+    "durationMin": 90,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0276",
+    "title": "Soft Plastic Chair",
+    "skills": [
+      "skl_retrieval_augmented_generation",
+      "skl_ai_agents",
+      "skl_facilitation"
+    ],
+    "durationMin": 240,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0277",
+    "title": "Elegant Ceramic Sausages",
+    "skills": [
+      "skl_project_management",
+      "skl_vector_search"
+    ],
+    "durationMin": 180,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0278",
+    "title": "Fantastic Bamboo Salad",
+    "skills": [
+      "skl_presentations"
+    ],
+    "durationMin": 45,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0279",
+    "title": "Unbranded Silk Fish",
+    "skills": [
+      "skl_presentations",
+      "skl_llm_evaluation"
+    ],
+    "durationMin": 120,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0280",
+    "title": "Gorgeous Marble Gloves",
+    "skills": [
+      "skl_project_management"
+    ],
+    "durationMin": 45,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0281",
+    "title": "Oriental Concrete Keyboard",
+    "skills": [
+      "skl_demo_skills",
+      "skl_project_management"
+    ],
+    "durationMin": 180,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0282",
+    "title": "Tasty Bronze Car",
+    "skills": [
+      "skl_customer_objection_handling",
+      "skl_coaching",
+      "skl_ai_agents"
+    ],
+    "durationMin": 15,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0283",
+    "title": "Small Concrete Hat",
+    "skills": [
+      "skl_sql",
+      "skl_time_management",
+      "skl_retrieval_augmented_generation"
+    ],
+    "durationMin": 15,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0284",
+    "title": "Generic Marble Ball",
+    "skills": [
+      "skl_business_analysis",
+      "skl_change_management",
+      "skl_communication"
+    ],
+    "durationMin": 240,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0285",
+    "title": "Unbranded Cotton Fish",
+    "skills": [
+      "skl_typescript"
+    ],
+    "durationMin": 15,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0286",
+    "title": "Generic Silk Table",
+    "skills": [
+      "skl_ai_agents"
+    ],
+    "durationMin": 90,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0287",
+    "title": "Tasty Wooden Pizza",
+    "skills": [
+      "skl_project_management",
+      "skl_retrieval_augmented_generation"
+    ],
+    "durationMin": 240,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0288",
+    "title": "Soft Marble Chips",
+    "skills": [
+      "skl_change_management"
+    ],
+    "durationMin": 240,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0289",
+    "title": "Generic Bamboo Ball",
+    "skills": [
+      "skl_demo_skills"
+    ],
+    "durationMin": 90,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0290",
+    "title": "Handmade Concrete Table",
+    "skills": [
+      "skl_data_modeling",
+      "skl_demo_skills",
+      "skl_conflict_resolution"
+    ],
+    "durationMin": 15,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0291",
+    "title": "Handmade Marble Table",
+    "skills": [
+      "skl_vector_search",
+      "skl_customer_objection_handling",
+      "skl_project_management"
+    ],
+    "durationMin": 30,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0292",
+    "title": "Incredible Silk Shirt",
+    "skills": [
+      "skl_time_management",
+      "skl_cloud_architecture"
+    ],
+    "durationMin": 60,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0293",
+    "title": "Awesome Wooden Shoes",
+    "skills": [
+      "skl_prompt_engineering",
+      "skl_discovery_calls",
+      "skl_data_modeling",
+      "skl_facilitation"
+    ],
+    "durationMin": 120,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0294",
+    "title": "Licensed Gold Soap",
+    "skills": [
+      "skl_stakeholder_management"
+    ],
+    "durationMin": 180,
+    "modality": "roleplay"
+  },
+  {
+    "id": "crs_0295",
+    "title": "Generic Bronze Tuna",
+    "skills": [
+      "skl_data_modeling"
+    ],
+    "durationMin": 15,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0296",
+    "title": "Awesome Silk Gloves",
+    "skills": [
+      "skl_stakeholder_management",
+      "skl_presentations"
+    ],
+    "durationMin": 60,
+    "modality": "book"
+  },
+  {
+    "id": "crs_0297",
+    "title": "Soft Gold Pants",
+    "skills": [
+      "skl_retrieval_augmented_generation",
+      "skl_python",
+      "skl_typescript"
+    ],
+    "durationMin": 30,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0298",
+    "title": "Oriental Aluminum Cheese",
+    "skills": [
+      "skl_facilitation",
+      "skl_account_planning"
+    ],
+    "durationMin": 180,
+    "modality": "lab"
+  },
+  {
+    "id": "crs_0299",
+    "title": "Small Cotton Salad",
+    "skills": [
+      "skl_team_leadership",
+      "skl_stakeholder_management"
+    ],
+    "durationMin": 240,
+    "modality": "video"
+  },
+  {
+    "id": "crs_0300",
+    "title": "Elegant Metal Computer",
+    "skills": [
+      "skl_ai_agents",
+      "skl_solution_design",
+      "skl_conflict_resolution",
+      "skl_presentations"
+    ],
+    "durationMin": 240,
+    "modality": "book"
+  }
+]

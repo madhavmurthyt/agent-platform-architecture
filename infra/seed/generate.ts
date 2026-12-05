@@ -125,7 +125,6 @@ const courses = Array.from({ length: 300 }, (_, index) => {
 });
 
 const shuffledCourseIds = faker.helpers.shuffle(courses.map(({ id }) => id));
-
 const entitlements = [
   ...shuffledCourseIds.slice(0, 220).map((courseId) =>
     Entitlement.parse({ tenantId: "tnt_acme", courseId }),

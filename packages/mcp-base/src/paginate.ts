@@ -29,8 +29,23 @@ export function paginate<T>(
   pageSize: number,
 ): { items: T[]; nextCursor?: string } {
   // TODO: decode cursor to get offset (default 0)
+  let offset;
+  if(cursor) {
+    offset = parseInt(Buffer.from(cursor, "base64").toString(), 10);
+  } else {
+    offset = 0;
+  }
   // TODO: slice items from offset to offset + pageSize
+  const slicedItems = items.slice(offset, offset + pageSize);
+
   // TODO: if more items remain, encode next offset as base64 nextCursor
+  let nextCursor;
+  if (offset + pageSize < items.length) {
+    nextCursor = Buffer.from(String(offset + pageSize)).toString("base64");
+  } else {
+    nextCursor = undefined;
+  }
   // TODO: return { items: slicedItems, nextCursor }
-  throw new Error("not implemented");
+
+  return { items: slicedItems, nextCursor };
 }

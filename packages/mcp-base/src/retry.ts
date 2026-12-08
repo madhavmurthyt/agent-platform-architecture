@@ -40,23 +40,22 @@ export async function withRetry<T>(
 
 
 function isRetryable(error: unknown): boolean {
+  const name = (error as { name?: string }).name;
+  const code = (error as { code?: string }).code;
   const status = (error as { status?: number }).status;
 
-  // Check if the error is a timeout (no status code)
-  if (typeof status !== "number"  ) {
-    return true;
-  }
-  
-  // Check if the error is a 429 (rate-limited)
-  if (status === 429) {
-    return true;
-  }
+  // Timeout or abort — the request may not have reached the server
+  if (name === "TimeoutError" || name === "AbortError") return true;
 
-  // Check if the error is a 5xx (server error)
-  if (status >= 500 && status < 600) {
-    return true;
-  }
+  // Network-level failures — server was unreachable, connection dropped
+  if (code === "ECONNRESET" || code === "ECONNREFUSED" || code === "ENOTFOUND") return true;
 
-  // Otherwise, it's not retriable
+  // HTTP 429 — rate-limited, server is explicitly saying "slow down"
+  if (status === 429) return true;
+
+  // HTTP 5xx — server error, might recover on retry
+  if (typeof status === "number" && status >= 500) return true;
+
+  // Everything else (TypeError, 400, 401, 404…) — not retryable
   return false;
 }

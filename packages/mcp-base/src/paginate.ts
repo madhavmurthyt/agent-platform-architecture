@@ -23,6 +23,7 @@
 //
 // TODO: implement paginate<T>(items, cursor, pageSize) -> { items: T[], nextCursor?: string }
 
+
 export function paginate<T>(
   items: T[],
   cursor: string | undefined,
@@ -32,6 +33,9 @@ export function paginate<T>(
   let offset;
   if(cursor) {
     offset = parseInt(Buffer.from(cursor, "base64").toString(), 10);
+    if (isNaN(offset) || offset < 0) {
+      throw(new Error(`Invalid cursor: ${cursor}`));
+    }
   } else {
     offset = 0;
   }

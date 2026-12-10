@@ -1,10 +1,11 @@
-import { describe, test, expect } from "vitest";
+import { describe, test, expect, assert } from "vitest";
 import { withRetry } from "../retry.js";
 
 describe("withRetry", () => {
   test("returns result on first success", async () => {
     const result = await withRetry(async () => "ok");
     // TODO: assert result equals "ok"
+    expect(result).toBe("ok");
   });
 
   test("retries on 503 and eventually succeeds", async () => {
@@ -19,6 +20,8 @@ describe("withRetry", () => {
     );
     // TODO: assert result equals "recovered"
     // TODO: assert calls equals 3
+    expect(result).toBe("recovered");
+    expect(calls).toBe(3);
   });
 
   test("retries on 429 rate limit", async () => {
@@ -33,6 +36,8 @@ describe("withRetry", () => {
     );
     // TODO: assert result equals "ok"
     // TODO: assert calls equals 2
+    expect(result).toBe("ok");
+    expect(calls).toBe(2);
   });
 
   test("does NOT retry on 400 bad request", async () => {
@@ -47,6 +52,7 @@ describe("withRetry", () => {
       ),
     ).rejects.toMatchObject({ status: 400 });
     // TODO: assert calls equals 1 (no retries)
+    expect(calls).toBe(1);
   });
 
   test("does NOT retry a TypeError (code bug)", async () => {
@@ -61,6 +67,7 @@ describe("withRetry", () => {
       ),
     ).rejects.toBeInstanceOf(TypeError);
     // TODO: assert calls equals 1 (no retries)
+    expect(calls).toBe(1);
   });
 
   test("gives up after all attempts exhausted", async () => {
@@ -75,5 +82,6 @@ describe("withRetry", () => {
       ),
     ).rejects.toMatchObject({ status: 503 });
     // TODO: assert calls equals 3 (tried 3 times then gave up)
+    expect(calls).toBe(3);
   });
 });

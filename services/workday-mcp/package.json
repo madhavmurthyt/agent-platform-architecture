@@ -1,0 +1,17 @@
+{
+  "name": "workday-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/server.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "contracts": "workspace:*",
+    "fastify": "5.3.3",
+    "mcp-base": "workspace:*",
+    "zod": "3.24.4"
+  }
+}

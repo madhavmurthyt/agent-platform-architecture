@@ -22,24 +22,44 @@ export function buildServer(): McpServer {
   //   cursor:   z.string().optional() — pagination cursor from a previous call
   //
   // Registration shape:
-  //   server.registerTool(
-  //     "find_learners",
-  //     {
-  //       title: "Find learners",
-  //       description: <tell the model what this does and when NOT to use it>,
-  //       inputSchema: { ... },
-  //       annotations: { readOnlyHint: true },
-  //     },
-  //     defineTool("find_learners", async ({ tenantId, orgUnit, role, cursor }) => {
-  //       // 1. Get all learners for the tenant using learnersFor(tenantId)
-  //       // 2. Filter by orgUnit and role (if provided)
-  //       // 3. Map to { id, role, region } only — strip skills and other fields
-  //       // 4. Paginate with pageSize 50
-  //       // 5. Return { content: [{ type: "text", text: JSON.stringify(page) }] }
-  //     }),
-  //   );
+    server.registerTool(
+      "find_learners",
+      {
+        title: "Find learners",
+        description: "Find learners in a tenant by org unit and/or role. " + 
+              "Returns at most 50 per page; use nextCursor for more. " +
+              "Use summarize_skill_gaps instead if you only need counts.",
+        inputSchema: { 
+            tenantId: z.string(),
+            orgUnit: z.string().optional(),
+            role: z.string().optional(),
+            cursor: z.string().optional(),
+         },
+        annotations: { readOnlyHint: true },
+      },
+       defineTool("find_learners", async ({ tenantId, orgUnit, role, cursor }: { tenantId: string; orgUnit?: string; role?: string; cursor?: string }) => {
+        
+        // 1. Get all learners for the tenant using learnersFor(tenantId)
+        // 2. Filter by orgUnit and role (if provided)
+        // 3. Map to { id, role, region } only — strip skills and other fields
+        // 4. Paginate with pageSize 50
+        // 5. Return { content: [{ type: "text", text: JSON.stringify(page) }] }
+        const all = learnersFor(tenantId);
+        const filtered = all.filter((l) => {
+          if (orgUnit && l.orgUnit !== orgUnit) return false;
+          if (role && l.role !== role) return false;
+          return true;
+        });
+        const mapped = filtered.map((l) => ({ id: l.id, role: l.role, region: l.region }));
+        const page = paginate(mapped, cursor, 50);
+        return { content: [{ type: "text" as const, text: JSON.stringify(page) }] };
+
+      }),
+  );
+
 
   // ─── get_skill_gaps ────────────────────────────────────────────
+
   server.registerTool(
     "get_skill_gaps",
     {
@@ -73,7 +93,7 @@ export function buildServer(): McpServer {
         }
       }
 
-      return { content: [{ type: "text", text: JSON.stringify(gaps) }] };
+      return { content: [{ type: "text" as const, text: JSON.stringify(gaps) }] };
     }),
   );
 
@@ -110,7 +130,7 @@ export function buildServer(): McpServer {
         summary.push({ skillId, totalLearners: matched.length, belowTarget });
       }
 
-      return { content: [{ type: "text", text: JSON.stringify(summary) }] };
+      return { content: [{ type: "text" as const, text: JSON.stringify(summary) }] };
     }),
   );
 

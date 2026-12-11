@@ -3,7 +3,7 @@ import { audit } from "./audit.js";
 
 export function defineTool<T extends Record<string, unknown>>(
   toolName: string,
-  handler: (args: T) => Promise<{ content: { type: string; text: string }[]; structuredContent?: unknown }>,
+  handler: (args: T) => Promise<{ content: { type: "text"; text: string }[]; structuredContent?: Record<string, unknown> }>,
 ) {
   return async (args: T) => {
     const start = Date.now();
@@ -30,7 +30,7 @@ export function defineTool<T extends Record<string, unknown>>(
         error: message,
       });
       return {
-        content: [{ type: "text", text: message }],
+        content: [{ type: "text" as const, text: message }],
         isError: true as const,
       };
     }
